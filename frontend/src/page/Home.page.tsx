@@ -3,9 +3,7 @@ import Header from "@/components/ui/header"
 import { Link } from "react-router-dom"
 import {
   Card,
-  CardAction,
   CardContent,
-  CardDescription,
   CardFooter,
   CardHeader,
   CardTitle,
@@ -15,10 +13,8 @@ import { Button } from "@/components/shadcn/button.tsx"
 const Home = () => {
   return (
     <>
-      <Header />
-
-      <div className="flex w-full items-center justify-center p-4">
-        <Card>
+      <div className="flex w-full items-center justify-center p-4 gap-2.5">
+        <Card className="w-auto max-w-1/4">
           <CardHeader>
             <CardTitle className="align-text-top">New to CoodRoom?</CardTitle>
 
@@ -29,6 +25,20 @@ const Home = () => {
           <CardFooter>
             <Button>
               <Link to="/register">Register </Link>
+            </Button>
+          </CardFooter>
+        </Card>
+
+        <Card className="w-auto max-w-1/4">
+          <CardHeader>
+            <CardTitle className="align-text-top">Old to CoodRoom?</CardTitle>
+          </CardHeader>
+          <CardContent>
+            <p>continu your old projects from where you left them.</p>
+          </CardContent>
+          <CardFooter>
+            <Button>
+              <Link to="/signUp">Sign Up </Link>
             </Button>
           </CardFooter>
         </Card>

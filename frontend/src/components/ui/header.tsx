@@ -11,7 +11,12 @@ const Header = () => {
   return (
     <div className="flex w-full items-center justify-center p-4">
       <div className="flex w-3/4 items-center justify-around p-2  border-2 rounded-2xl">
-        <h1 className="text-2xl font-semibold">CodeRoom</h1>
+        <a
+          href="/"
+          className="text-2xl font-semibold"
+        >
+          CoodRoom
+        </a>
 
         <NavigationMenu>
           <NavigationMenuList>

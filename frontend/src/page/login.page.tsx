@@ -1,9 +1,9 @@
-import Login from "@/components/Auth/Login"
+import {LoginForm} from "@/components/Auth/LoginForm"
 
 const LoginPage = () => {
-return (
+  return (
     <div className="flex w-full items-center justify-center p-4">
-      <Login />
+      <LoginForm />
     </div>
   )
 }
